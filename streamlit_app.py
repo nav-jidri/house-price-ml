@@ -4,7 +4,7 @@ import streamlit as st
 
 from train_model import MODEL_PATH, train_model
 
-st.set_page_config(page_title="House Price Prediction", page_icon="🏠")
+st.set_page_config(page_title="House Price Prediction - Version 2", page_icon="🏠")
 st.title("House Price Prediction")
 st.write("Enter California housing details to estimate the median house value.")
 
